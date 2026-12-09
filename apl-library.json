@@ -1,20 +1,20 @@
 {
-  "name": "stqdm",
-  "package": "stqdm",
-  "version": "1.0.0",
-  "title": "مكتبة stqdm — مكتبة stqdm للغة APL للغة APL",
-  "description": "مكتبة stqdm للغة APL. كلمات عربية للغة APL تلف حزمة stqdm.",
-  "entry": "stqdm_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "stqdm"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "stqdm"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-stqdm"
+ "name": "stqdm",
+ "package": "stqdm",
+ "version": "1.0.0",
+ "title": "مكتبة stqdm للغة APL",
+ "description": "مكتبة stqdm للغة APL. كلمات عربية للغة APL تلف حزمة stqdm.",
+ "entry": "stqdm_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "stqdm"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "stqdm"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-stqdm"
 }
