@@ -3,7 +3,7 @@
  "package": "stqdm",
  "version": "1.0.0",
  "title": "مكتبة stqdm للغة APL",
- "description": "مكتبة stqdm للغة APL. كلمات عربية للغة APL تلف حزمة stqdm.",
+ "description": "شريط تقدّم لـ Streamlit بأسماء عربية: الخطوات والتهيئة.",
  "entry": "stqdm_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
